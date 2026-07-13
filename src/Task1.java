@@ -3,27 +3,27 @@ import java.util.Scanner;
 public class Task1 {
 
     /*
-     * This recursive method returns:
-     * 1² + 2² + ... + n²
-     *
-     * Base case:
-     * If n = 0, there are no numbers to add, so the result is 0.
-     *
-     * Recursive case:
-     * The sum up to n is equal to the sum up to n - 1 plus n²:
-     *
-     * sumOfSquares(n) = sumOfSquares(n - 1) + n²
-     *
-     * Why it is correct:
-     * The recursive call correctly finds the sum from 1² to (n - 1)².
-     * Then the method adds the last required term, n².
-     * Therefore, the returned result is 1² + 2² + ... + n².
-     *
-     * Time complexity: O(n)
-     * The method makes one recursive call for every value from n to 0.
-     *
-     * Auxiliary space complexity: O(n)
-     * The recursion uses n call-stack frames.
+      This recursive method returns:
+      1² + 2² + ... + n²
+     
+     Base case:
+      If n = 0, there are no numbers to add, so the result is 0.
+     
+      Recursive case:
+     The sum up to n is equal to the sum up to n - 1 plus n²:
+     
+      sumOfSquares(n) = sumOfSquares(n - 1) + n²
+     
+      Why it is correct:
+      The recursive call correctly finds the sum from 1² to (n - 1)².
+      Then the method adds the last required term, n².
+      Therefore, the returned result is 1² + 2² + ... + n².
+     
+      Time complexity: O(n)
+     The method makes one recursive call for every value from n to 0.
+     
+      Auxiliary space complexity: O(n)
+     The recursion uses n call-stack frames.
      */
     public static long sumOfSquares(int n) {
         if (n == 0) {
